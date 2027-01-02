@@ -21,6 +21,19 @@ This repository is a small runnable app. The part you reuse is one folder: `src/
 - Node.js 20.9 or newer
 - Next.js 16, React 19, Tailwind CSS 3 (Tailwind 4 is not set up)
 
+## Screenshots
+Home Page
+![Devutilitykits Page Builder Home](docs/DevutilityKits-Page-builder.png)
+
+Page Builder Options (Create/Edit Page, Layout, etc.)
+![Devutilitykits Page Builder Home](docs/DevutilityKits-Page-builder-Options.png)
+
+Page Builder Sections
+![Devutilitykits Page Builder Home](docs/DevutilityKits-Page-builder-Sections.png)
+
+Page Builder Widgets
+![Devutilitykits Page Builder Home](docs/DevutilityKits-Page-builder-Widgets.png)
+
 ## Quick start
 
 ```bash
