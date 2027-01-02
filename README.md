@@ -342,7 +342,6 @@ User accounts, roles, a media library page and a visual menu editor are left to 
 | Public page returns 404 | Set its status to Published |
 | Saved page not updating | Press **Save**, then reload the page |
 
-## Licence
 
 ## Licence
 
