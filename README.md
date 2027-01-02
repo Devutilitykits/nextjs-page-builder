@@ -1,7 +1,5 @@
 # DevutilityKits Page builder
 
-By [DevutilityKits](https://devutilitykits.com/). Explore more [free developer tools](https://devutilitykits.com/tools).
-
 A drag-and-drop page builder for Next.js (App Router), with editable header and footer layouts, category page layouts and single item page layouts.
 
 This repository is a small runnable app. The part you reuse is one folder: `src/devutility-page-builder/`.
@@ -342,11 +340,8 @@ User accounts, roles, a media library page and a visual menu editor are left to 
 | Public page returns 404 | Set its status to Published |
 | Saved page not updating | Press **Save**, then reload the page |
 
-## More from DevutilityKits
-
-- [DevutilityKits](https://devutilitykits.com/): the official website
-- [DevutilityKits Tools](https://devutilitykits.com/tools): online utilities for developers
+## Licence
 
 ## Licence
 
-No licence file is included yet. The owner should add one before sharing this code.
+MIT License. You are free to use, modify and distribute this starter. See [LICENSE](./LICENSE).
