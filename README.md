@@ -1,5 +1,7 @@
 # DevutilityKits Page builder
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/devutilitykits)
+
 A drag-and-drop page builder for Next.js (App Router), with editable header and footer layouts, category page layouts and single item page layouts.
 
 This repository is a small runnable app. The part you reuse is one folder: `src/devutility-page-builder/`.
@@ -345,3 +347,22 @@ User accounts, roles, a media library page and a visual menu editor are left to 
 ## Licence
 
 MIT License. You are free to use, modify and distribute this starter. See [LICENSE](./LICENSE).
+
+---
+
+<div align="center">
+
+### ☕ Enjoying this project?
+
+If it saved you a few hours of setup, you can buy me a coffee.<br>
+Your support helps keep DevUtilityKits free for everyone.
+
+<a href="https://buymeacoffee.com/devutilitykits" target="_blank">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="50">
+</a>
+
+⭐ A star on the repository helps too!
+
+</div>
+
+---
